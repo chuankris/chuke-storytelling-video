@@ -1,0 +1,4 @@
+interface:
+  display_name: "Chuke Storytelling Video"
+  short_description: "Produce reviewed storytelling video episodes for ³õ¿ÌÅÄ°¸¾ªÆæ."
+  default_prompt: "Use this skill to draft, review, storyboard, and prepare a storytelling video episode."
